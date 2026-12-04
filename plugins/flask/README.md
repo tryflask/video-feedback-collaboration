@@ -28,9 +28,7 @@ framework.)
 
 The skill, `video-feedback`, says when a piece of work belongs in Flask, runs the
 feedback loop on it, and covers how it runs with a team. It ships with the
-connection to the [Flask MCP server](https://flask.do/mcp). How to work in Flask
-(the upload steps, versions, feedback, files and notes) comes from the server
-itself, through its `get_guide` tool, so it is always current.
+connection to the [Flask MCP server](https://flask.do/mcp).
 
 ## Install
 
@@ -99,13 +97,7 @@ instructions. The full tool list and how your data is handled: https://flask.do/
 
 ## Plans
 
-Flask is a paid product with a free plan, and you need a Flask account to use it.
-
-- Free: every feature, no card. 5 assets, each with unlimited versions (web and agent
-  uploads share the 5; folders and versions never count).
-- Pro: $15 per user/month, billed yearly, for unlimited assets.
-- Reviewers never need a seat, on any plan.
-
+You need a Flask account. There is a free plan, and reviewers never need a seat.
 Details: https://flask.do/pricing
 
 ## Docs and support

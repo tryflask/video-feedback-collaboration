@@ -2,7 +2,7 @@
   "name": "flask",
   "displayName": "Flask",
   "description": "Flask (flask.do): video review and feedback for agent-made media, not the Python web framework. Your agent uploads a render (video, animation, image) and shares the link at once; people review it with typed comments, drawings and voice, camera or screen recordings on the frame; the agent reads that feedback, makes the changes and uploads the next version of the same asset.",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "author": {
     "name": "Flask",
     "email": "hello@flask.do",
@@ -26,7 +26,7 @@
     "collaboration",
     "mcp"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://flask.do/mcp",
   "supportUrl": "https://flask.do/mcp#support",
   "privacyPolicyUrl": "https://flask.do/privacy-policy",
