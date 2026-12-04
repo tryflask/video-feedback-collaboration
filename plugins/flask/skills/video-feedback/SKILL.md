@@ -19,17 +19,12 @@ comments, and the working files attached to a version are the code behind it.
 If the `flask` MCP server's tools are available (upload_file_start, feedback_list,
 wait_for_feedback, ...), go on to the loop.
 
-If they are not, Flask needs connecting once, with a Flask account. Signing in is the
-user's step, never yours. Give them the one step for their client:
+If they are not, the `flask` server that comes with this plugin needs connecting once,
+with a Flask account. Signing in is the user's step, never yours:
 
-- Claude Code with this plugin: run `/mcp`, choose `flask`, sign in in the browser.
-- Claude Code without the plugin:
-  `claude mcp add --scope user --transport http flask https://api.flask.do/api/mcp/mcp`,
-  then `/mcp` to sign in.
-- Claude apps (claude.ai, Desktop, Cowork): Customize > Connectors, add
-  `https://api.flask.do/api/mcp/mcp`, then sign in. It then works in every Claude
-  app, and in Claude Code signed in with the same Claude account.
-- Claude Code, Cursor and Codex in one go: `npx flask-feedback`.
+- Claude Code: run `/mcp`, choose `flask`, sign in in the browser.
+- Claude apps (claude.ai, Desktop, Cowork): open this plugin's page and connect Flask
+  under Connectors.
 
 New tools load when a session starts: after connecting, the user resumes the session
 (`claude --continue`) and you carry on from there.

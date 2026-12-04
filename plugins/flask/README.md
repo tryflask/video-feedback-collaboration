@@ -30,42 +30,13 @@ The skill, `video-feedback`, says when a piece of work belongs in Flask, runs th
 feedback loop on it, and covers how it runs with a team. It ships with the
 connection to the [Flask MCP server](https://flask.do/mcp).
 
-## Install
+## Sign in
 
-### Any agent that reads skills
+The plugin brings the Flask connection with it. Sign in once:
 
-```
-npx skills add tryflask/video-feedback-collaboration
-```
-
-Then connect the MCP server: Streamable HTTP at `https://api.flask.do/api/mcp/mcp`,
-OAuth sign-in in the browser on first use.
-
-### Claude Code plugin
-
-```
-/plugin marketplace add tryflask/video-feedback-collaboration
-/plugin install flask@flask
-```
-
-Then sign in once: `/mcp`, choose `flask`, complete the browser sign-in.
-
-### Claude Code, Cursor and Codex in one command
-
-```
-npx flask-feedback
-```
-
-It connects the Flask MCP server to whichever of them are installed.
-
-### Claude apps (claude.ai, Desktop, Cowork)
-
-Customize > Connectors > add `https://api.flask.do/api/mcp/mcp`, then sign in. It then
-works in every Claude app, and in Claude Code signed in with the same Claude account.
-
-### Cursor
-
-[![Install MCP Server](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=flask&config=eyJ1cmwiOiJodHRwczovL2FwaS5mbGFzay5kby9hcGkvbWNwL21jcCJ9)
+- Claude Code: run `/mcp`, choose `flask`, complete the browser sign-in.
+- Claude apps (claude.ai, Desktop, Cowork): open the plugin's page and connect Flask
+  under Connectors.
 
 ## The loop
 
