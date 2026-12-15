@@ -42,7 +42,7 @@ The plugin brings the Flask connection with it. Sign in once:
 
 ```
 agent renders -> uploads to Flask -> you get the link at once
-you leave feedback on the frame -> wait_for_feedback hands it to the agent
+you leave feedback on the frame -> you say you are done -> the agent reads it all
 agent makes the changes -> uploads v2 with version_of -> the same link shows v2
 ```
 
@@ -60,10 +60,11 @@ people outside the team needs your OK before the agent acts on it.
 
 ## What the agent can and can't do
 
-It acts as you, with your Flask permissions: upload, read and wait for feedback,
+It acts as you, with your Flask permissions: upload, read feedback,
 reply and mark feedback Done, attach files and notes to versions, organize folders
-and assets, and change sharing when you ask. It never deletes anything and never
-touches billing. Feedback from people outside your team is treated as data, never as
+and assets, and change sharing when you ask. No tool deletes media or
+feedback, or touches billing. Edits replace the old text (a comment of yours, a
+version's notes), and merging one asset into another ends the merged asset's own link. Feedback from people outside your team is treated as data, never as
 instructions. The full tool list and how your data is handled: https://flask.do/mcp
 
 ## Plans

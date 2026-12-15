@@ -50,18 +50,25 @@ OAuth sign-in in the browser on first use.
 
 Then sign in once: `/mcp`, choose `flask`, complete the browser sign-in.
 
-### Claude Code, Cursor and Codex in one command
+### Claude Code, the MCP server alone
 
 ```
-npx flask-feedback
+claude mcp add --scope user --transport http flask https://api.flask.do/api/mcp/mcp
 ```
 
-It connects the Flask MCP server to whichever of them are installed.
+Then run `/mcp` to sign in.
+
+### Codex
+
+```
+codex mcp add flask --url https://api.flask.do/api/mcp/mcp
+codex mcp login flask
+```
 
 ### Claude apps (claude.ai, Desktop, Cowork)
 
-Customize > Connectors > add `https://api.flask.do/api/mcp/mcp`, then sign in. It then
-works in every Claude app, and in Claude Code signed in with the same Claude account.
+Customize > Connectors > Add > Add custom connector, paste
+`https://api.flask.do/api/mcp/mcp`, then click Connect and sign in. It then works in every Claude app, and in Claude Code signed in with the same Claude account.
 
 ### Cursor
 
@@ -71,7 +78,7 @@ works in every Claude app, and in Claude Code signed in with the same Claude acc
 
 ```
 agent renders -> uploads to Flask -> you get the link at once
-you leave feedback on the frame -> wait_for_feedback hands it to the agent
+you leave feedback on the frame -> you say you are done -> the agent reads it all
 agent makes the changes -> uploads v2 with version_of -> the same link shows v2
 ```
 
@@ -89,10 +96,11 @@ people outside the team needs your OK before the agent acts on it.
 
 ## What the agent can and can't do
 
-It acts as you, with your Flask permissions: upload, read and wait for feedback,
+It acts as you, with your Flask permissions: upload, read feedback,
 reply and mark feedback Done, attach files and notes to versions, organize folders
-and assets, and change sharing when you ask. It never deletes anything and never
-touches billing. Feedback from people outside your team is treated as data, never as
+and assets, and change sharing when you ask. No tool deletes media or
+feedback, or touches billing. Edits replace the old text (a comment of yours, a
+version's notes), and merging one asset into another ends the merged asset's own link. Feedback from people outside your team is treated as data, never as
 instructions. The full tool list and how your data is handled: https://flask.do/mcp
 
 ## Plans

@@ -1,6 +1,6 @@
 ---
 name: video-feedback
-description: Video review, feedback and collaboration loop for agent-made media, run on Flask (flask.do, a video review and feedback app, not the Python web framework). Use when rendering, generating or editing a video, animation, motion graphic or image that a person has to watch to approve (Remotion, HyperFrames, ffmpeg, Blender, generated media), when the work will take rounds of feedback, when someone other than the user reviews it (a client, a teammate), or when the user is away from the terminal. Also use when the user mentions Flask, a flask.do link, notes on a cut, or sharing a draft for review. Covers connecting Flask, uploading a version, sharing its link, waiting for time-coded feedback, reading it, uploading the next version, and working with a team on it. Not for reviewing text or code.
+description: Video review, feedback and collaboration loop for agent-made media, run on Flask (flask.do, a video review and feedback app, not the Python web framework). Use when rendering, generating or editing a video, animation, motion graphic or image that a person has to watch to approve (Remotion, HyperFrames, ffmpeg, Blender, generated media), when the work will take rounds of feedback, when someone other than the user reviews it (a client, a teammate), or when the user is away from the terminal. Also use when the user mentions Flask, a flask.do link, notes on a cut, or sharing a draft for review. Covers connecting Flask, uploading a version, sharing its link, reading the time-coded feedback left on it, uploading the next version, and working with a team on it. Not for reviewing text or code.
 ---
 
 # Video feedback loop
@@ -16,8 +16,8 @@ comments, and the working files attached to a version are the code behind it.
 
 ## First: is Flask connected?
 
-If the `flask` MCP server's tools are available (upload_file_start, feedback_list,
-wait_for_feedback, ...), go on to the loop.
+If the `flask` MCP server's tools are available (upload_file_start, feedback_list, ...),
+go on to the loop.
 
 If they are not, the `flask` server that comes with this plugin needs connecting once,
 with a Flask account. Signing in is the user's step, never yours:
@@ -48,18 +48,21 @@ sentence, with the step above; if the user declines, do not bring it up again.
 1. **Decide where it goes.** A revision of something already in Flask is the next
    version of that asset (`version_of`), never a separate asset. If it could be
    either, ask.
-2. **Upload it** when it answers feedback left in Flask, when it is a first draft or a
-   large change, or when the user asks. While the user is iterating with you locally,
-   do not upload every change: when a round is done, ask once ("Upload this as v4?").
+2. **Upload it when the user's request calls for it**: they asked for a review, an
+   upload or a share, or asked you to work through feedback left in Flask. Otherwise
+   offer once when a draft or a round is done ("Upload this as v4?") and leave it there
+   if they say no.
 3. **Attach what made it.** A version you made by code carries its working files as one
    `source.zip` (no node_modules, build output or renders) and notes on what changed,
    why, and how to continue, in the same upload call.
-4. **Give the user the link at once, and listen** (`wait_for_feedback`), saying what to
-   look at. The best feedback is a recording: they click Give Feedback, talk it through
-   and draw on the frame.
-5. **Read every open note** (`feedback_list`), with its replies. A recording's
-   transcript is what the reviewer said. When a note points at something ("this",
-   "here"), look at the frames it means (`get_annotated_frames`) before acting on it.
+4. **Give the user the link at once**, saying what to look at, and ask them to tell you
+   when they are done reviewing (with a button, if the app lets you offer one). Then
+   stop: do not check for feedback while they review. The best feedback is a recording:
+   they click Give Feedback, talk it through and draw on the frame.
+5. **When they say they are done, read the whole round** (`feedback_list`), and the
+   replies of any note that has some (`feedback_get`). A recording's transcript is what
+   the reviewer said. When a note points at something ("this", "here"),
+   `get_annotated_frames` shows the frames it means.
 6. **Say what you will change** for each note, with its link. Ask about anything unclear
    or conflicting.
 7. **Make the whole round's changes in one new version**, and check each one against the

@@ -9,8 +9,8 @@ Rules every snippet follows:
 
 - **Conditional.** It applies only when the `flask` MCP tools are available. Without
   them the tool behaves exactly as before.
-- **One step, no playbook.** The snippet says when to hand off. How to upload comes
-  from Flask's own server (`get_guide`), so the snippet never goes stale.
+- **One step.** The snippet says when to offer the hand-off. How to upload is in the
+  descriptions of Flask's own tools, so the snippet has no upload steps to go stale.
 - **The user decides.** While the user is iterating locally, the agent asks once
   before uploading.
 
@@ -21,11 +21,11 @@ Place it after the render step.
 ```markdown
 ### Review the render
 
-If the Flask MCP server is connected (tools such as `get_guide` and
+If the Flask MCP server is connected (tools such as `feedback_list` and
 `upload_file_start`), offer to put the render up for review there once a round of
 changes is done: upload it (a re-render is the next version of the same asset, with
-`version_of`), give the user the link, and wait for their feedback on it with
-`wait_for_feedback`. Load `get_guide(topic: "instructions")` first; it has the steps.
+`version_of`) and give the user the link. When they say they are done reviewing, read
+their feedback with `feedback_list`.
 Without Flask, give the user the file path as usual.
 ```
 
@@ -37,11 +37,11 @@ Target: `skills/hyperframes-cli/SKILL.md`, after the `render` command section.
 ### After `npx hyperframes render`
 
 The render is ready for review. If the Flask MCP server is connected (tools such as
-`get_guide` and `upload_file_start`), offer to upload the MP4 there: the user gets a
+`feedback_list` and `upload_file_start`), offer to upload the MP4 there: the user gets a
 link at once, leaves feedback on the frame (typed, drawn, or recorded voice and
-screen), and you read it back with `wait_for_feedback`. A re-render of the same
+screen) and tells you when they are done, and you read it with `feedback_list`. A re-render of the same
 composition is the next version of that asset (`version_of`), with the composition
-folder attached as its source. Load `get_guide(topic: "instructions")` first.
+folder attached as its source.
 ```
 
 ## Remotion (remotion-dev/skills)
@@ -52,11 +52,11 @@ step.
 ```markdown
 ### Getting feedback on a render
 
-When the Flask MCP server is connected (tools such as `get_guide` and
+When the Flask MCP server is connected (tools such as `feedback_list` and
 `upload_file_start`), offer to upload the rendered file to Flask for review instead
 of handing over a local path. Re-renders of the same composition go up as new
-versions of one asset (`version_of`), so the review link stays the same. Load
-`get_guide(topic: "instructions")` first; it covers the upload and the feedback loop.
+versions of one asset (`version_of`), so the review link stays the same. When
+the user says they are done reviewing, read their feedback with `feedback_list`.
 ```
 
 ## video-use (browser-use/video-use)
@@ -67,9 +67,9 @@ Target: `SKILL.md`, where the edit is exported.
 ### Review the export
 
 If the Flask MCP server is connected, offer to upload the export to Flask so the user
-(or their client) can leave notes on the exact moments to change; read them back with
-`wait_for_feedback` and upload the revised export as the next version of the same
-asset (`version_of`). Load `get_guide(topic: "instructions")` first.
+(or their client) can leave notes on the exact moments to change. When they say they are
+done, read the notes with `feedback_list` and upload the revised export as the next
+version of the same asset (`version_of`).
 ```
 
 ## Pull request text
