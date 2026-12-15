@@ -62,7 +62,7 @@ sentence, with the step above; if the user declines, do not bring it up again.
 5. **When they say they are done, read the whole round** (`feedback_list`), and the
    replies of any note that has some (`feedback_get`). A recording's transcript is what
    the reviewer said. When a note points at something ("this", "here"),
-   `get_annotated_frames` shows the frames it means.
+   `get_frame` with its `element_id` shows the frames it means.
 6. **Say what you will change** for each note, with its link. Ask about anything unclear
    or conflicting.
 7. **Make the whole round's changes in one new version**, and check each one against the
