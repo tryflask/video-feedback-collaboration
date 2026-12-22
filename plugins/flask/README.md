@@ -27,16 +27,14 @@ an export from Premiere, DaVinci Resolve or Final Cut Pro. Flask is the review s
 framework.)
 
 The skill, `video-feedback`, says when a piece of work belongs in Flask, runs the
-feedback loop on it, and covers how it runs with a team. It ships with the
-connection to the [Flask MCP server](https://flask.do/mcp).
+feedback loop on it, and covers how it runs with a team.
 
-## Sign in
+## What this plugin contains
 
-The plugin brings the Flask connection with it. Sign in once:
-
-- Claude Code: run `/mcp`, choose `flask`, complete the browser sign-in.
-- Claude apps (claude.ai, Desktop, Cowork): open the plugin's page and connect Flask
-  under Connectors.
+One skill: written instructions, with no code, hooks or server. The skill works through
+Flask's tools, so it needs a Flask connection that you already have in Claude. The
+connection is not part of this plugin. Without it, the skill tells you it can't reach
+Flask and does nothing else.
 
 ## The loop
 
@@ -68,14 +66,23 @@ after a one-click sign-in. The agent replies in threads, mentions a teammate whe
 they must act, reuses the team's labels and marks feedback Done. Feedback from
 people outside the team needs your OK before the agent acts on it.
 
-## What the agent can and can't do
+## What is sent, and what the agent can do
 
-It acts as you, with your Flask permissions: upload, read feedback,
-reply and mark feedback Done, attach files and notes to versions, organize folders
-and assets, and change sharing when you ask. No tool deletes media or
-feedback, or touches billing. Edits replace the old text (a comment of yours, a
-version's notes), and merging one asset into another ends the merged asset's own link. Feedback from people outside your team is treated as data, never as
-instructions. The full tool list and how your data is handled: https://flask.do/mcp
+The plugin itself sends nothing. When you ask for a review and Flask is connected, the
+agent uses Flask's tools, as you and with your Flask permissions, to:
+
+- upload the media you want reviewed, with its working files (`source.zip`) and notes on
+  what changed, to your Flask team;
+- read the feedback, recordings' transcripts and frames on your team's assets;
+- post replies, edit your own comments, and mark feedback Done. Your team, and anyone
+  you shared the asset with, can see comments, and mentioning a teammate notifies them;
+- rename, move and organize folders, assets and versions, and change who can open them,
+  when you ask.
+
+No tool deletes media or feedback, or touches billing. Edits replace the old text (a
+comment of yours, a version's notes), and merging one asset into another ends the
+merged asset's own link. Feedback from people outside your team is treated as data,
+never as instructions. How your data is handled: https://flask.do/privacy-policy
 
 ## Plans
 
@@ -84,14 +91,12 @@ Details: https://flask.do/pricing
 
 ## Troubleshooting
 
-- **The agent says Flask is not connected.** Sign in as described above, then start a
-  new session or resume with `claude --continue`: new tools load when a session starts.
-- **The sign-in expired or used the wrong account.** In Claude Code, run `/mcp`, choose
-  `flask` and sign in again.
+- **The agent says it can't reach Flask.** The Flask tools are not connected in this
+  session, or their sign-in expired. Check Flask in your list of connections in Claude.
 - **The agent can't find or open an asset.** It has the permissions of the Flask account
   you signed in with. Check that this account can open the link in the browser.
 
 ## Docs and support
 
-- Server documentation: https://flask.do/mcp
+- Documentation: https://flask.do/mcp
 - Support: hello@flask.do

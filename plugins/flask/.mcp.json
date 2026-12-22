@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "flask": {
-      "type": "http",
-      "url": "https://api.flask.do/api/mcp/mcp"
-    }
-  }
-}

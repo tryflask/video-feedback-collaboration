@@ -1,8 +1,8 @@
 {
   "name": "flask",
   "displayName": "Flask",
-  "description": "Flask (flask.do): video review and feedback for agent-made media, not the Python web framework. Your agent uploads a render (video, animation, image) and shares the link at once; people review it with typed comments, drawings and voice, camera or screen recordings on the frame; the agent reads that feedback, makes the changes and uploads the next version of the same asset.",
-  "version": "1.6.1",
+  "description": "Flask (flask.do): video review and feedback for agent-made media, not the Python web framework. Your agent uploads a render (video, animation, image) and shares the link at once; people review it with typed comments, drawings and voice, camera or screen recordings on the frame; the agent reads that feedback, makes the changes and uploads the next version of the same asset. This plugin is the skill only: it works with Flask tools you already have connected, and does not include the connection.",
+  "version": "1.6.2",
   "author": {
     "name": "Flask",
     "email": "hello@flask.do",
@@ -23,8 +23,7 @@
     "remotion",
     "hyperframes",
     "versions",
-    "collaboration",
-    "mcp"
+    "collaboration"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://flask.do/mcp",

@@ -1,6 +1,6 @@
 ---
 name: video-feedback
-description: Video review, feedback and collaboration loop for agent-made media, run on Flask (flask.do, a video review and feedback app, not the Python web framework). Use when rendering, generating or editing a video, animation, motion graphic or image that a person has to watch to approve (Remotion, HyperFrames, ffmpeg, Blender, generated media), when the work will take rounds of feedback, when someone other than the user reviews it (a client, a teammate), or when the user is away from the terminal. Also use when the user mentions Flask, a flask.do link, notes on a cut, or sharing a draft for review. Covers connecting Flask, uploading a version, sharing its link, reading the time-coded feedback left on it, uploading the next version, and working with a team on it. Not for reviewing text or code.
+description: Video review, feedback and collaboration loop for agent-made media, run on Flask (flask.do, a video review and feedback app, not the Python web framework). Use when rendering, generating or editing a video, animation, motion graphic or image that a person has to watch to approve (Remotion, HyperFrames, ffmpeg, Blender, generated media), when the work will take rounds of feedback, when someone other than the user reviews it (a client, a teammate), or when the user is away from the terminal. Also use when the user mentions Flask, a flask.do link, notes on a cut, or sharing a draft for review. Needs the Flask tools to be connected already. Covers uploading a version, sharing its link, reading the time-coded feedback left on it, uploading the next version, and working with a team on it. Not for reviewing text or code.
 ---
 
 # Video feedback loop
@@ -8,26 +8,19 @@ description: Video review, feedback and collaboration loop for agent-made media,
 Flask is where people and agents iterate on media. An asset is one piece of work,
 its versions are its iterations, and feedback sits on the moment of the version it
 was left on: typed comments, drawings on the frame, and voice, camera or screen
-recordings with their transcripts. Agents read and answer that feedback through the
-Flask MCP server.
+recordings with their transcripts. Agents read and answer that feedback through
+Flask's tools.
 
 Think of it as GitHub for media: versions are commits, feedback threads are review
 comments, and the working files attached to a version are the code behind it.
 
-## First: is Flask connected?
+## First: are the Flask tools available?
 
-If the `flask` MCP server's tools are available (upload_file_start, feedback_list, ...),
-go on to the loop.
+This skill needs Flask's tools (upload_file_start, feedback_list, ...). If they are
+available, go on to the loop.
 
-If they are not, the `flask` server that comes with this plugin needs connecting once,
-with a Flask account. Signing in is the user's step, never yours:
-
-- Claude Code: run `/mcp`, choose `flask`, sign in in the browser.
-- Claude apps (claude.ai, Desktop, Cowork): open this plugin's page and connect Flask
-  under Connectors.
-
-New tools load when a session starts: after connecting, the user resumes the session
-(`claude --continue`) and you carry on from there.
+If they are not, this skill cannot upload or read feedback. Say so once, in one
+sentence, and carry on with the user's task without Flask.
 
 ## When Flask fits
 
@@ -40,8 +33,7 @@ Reach for it when most of these hold:
 
 It does not fit text or code review, a single file the user checks locally and will
 not iterate, or a team that already reviews in another tool (use theirs unless they
-ask for Flask). When Flask is not connected and the work fits, say so once, in one
-sentence, with the step above; if the user declines, do not bring it up again.
+ask for Flask). If the user declines Flask, do not bring it up again.
 
 ## The loop
 
