@@ -50,6 +50,16 @@ Each version the agent makes by code carries its working files (`source.zip`) an
 notes on what changed, so anyone, person or agent, can pick up the work from the
 link alone.
 
+## Example prompts
+
+- "Render the intro and put it on Flask for review." The agent uploads the render and
+  gives you the link.
+- "I'm done reviewing. Read my notes on Flask and make the changes." The agent reads
+  every open note, says what it will change, makes the changes and uploads
+  the next version.
+- "What did the client say about the launch video this week?" The agent finds the video
+  and sums up the feedback on it, with a link to each note.
+
 ## With a team
 
 Share the asset's link and your team, clients and anyone else review on the same
@@ -71,6 +81,15 @@ instructions. The full tool list and how your data is handled: https://flask.do/
 
 You need a Flask account. There is a free plan, and reviewers never need a seat.
 Details: https://flask.do/pricing
+
+## Troubleshooting
+
+- **The agent says Flask is not connected.** Sign in as described above, then start a
+  new session or resume with `claude --continue`: new tools load when a session starts.
+- **The sign-in expired or used the wrong account.** In Claude Code, run `/mcp`, choose
+  `flask` and sign in again.
+- **The agent can't find or open an asset.** It has the permissions of the Flask account
+  you signed in with. Check that this account can open the link in the browser.
 
 ## Docs and support
 
