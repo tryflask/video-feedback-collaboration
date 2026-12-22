@@ -67,8 +67,9 @@ codex mcp login flask
 
 ### Claude apps (claude.ai, Desktop, Cowork)
 
-Customize > Connectors > Add > Add custom connector, paste
-`https://api.flask.do/api/mcp/mcp`, then click Connect and sign in. It then works in every Claude app, and in Claude Code signed in with the same Claude account.
+Open [Flask in Claude's directory](https://claude.ai/directory/flask-video), click
+Connect and sign in. It then works in every Claude app, and in Claude Code signed in
+with the same Claude account.
 
 ### Cursor
 

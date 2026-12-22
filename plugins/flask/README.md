@@ -38,6 +38,9 @@ The plugin brings the Flask connection with it. Sign in once:
 - Claude apps (claude.ai, Desktop, Cowork): open the plugin's page and connect Flask
   under Connectors.
 
+It is the same server as the Flask connector in Claude's directory. If you have both, you
+see one set of Flask tools, not two.
+
 ## The loop
 
 ```
@@ -68,14 +71,25 @@ after a one-click sign-in. The agent replies in threads, mentions a teammate whe
 they must act, reuses the team's labels and marks feedback Done. Feedback from
 people outside the team needs your OK before the agent acts on it.
 
-## What the agent can and can't do
+## What is sent, and what the agent can do
 
-It acts as you, with your Flask permissions: upload, read feedback,
-reply and mark feedback Done, attach files and notes to versions, organize folders
-and assets, and change sharing when you ask. No tool deletes media or
-feedback, or touches billing. Edits replace the old text (a comment of yours, a
-version's notes), and merging one asset into another ends the merged asset's own link. Feedback from people outside your team is treated as data, never as
-instructions. The full tool list and how your data is handled: https://flask.do/mcp
+The plugin connects to one server, Flask's own (`https://api.flask.do/api/mcp/mcp`), and
+sends data nowhere else. When you ask for a review, the agent uses Flask's tools, as you
+and with your Flask permissions, to:
+
+- upload the media you want reviewed, with its working files (`source.zip`) and notes on
+  what changed, to your Flask team;
+- read the feedback, recordings' transcripts and frames on your team's assets;
+- post replies, edit your own comments, and mark feedback Done. Your team, and anyone
+  you shared the asset with, can see comments, and mentioning a teammate notifies them;
+- rename, move and organize folders, assets and versions, and change who can open them,
+  when you ask.
+
+No tool deletes media or feedback, or touches billing. Edits replace the old text (a
+comment of yours, a version's notes), and merging one asset into another ends the
+merged asset's own link. Feedback from people outside your team is treated as data,
+never as instructions. The full tool list: https://flask.do/mcp.
+How your data is handled: https://flask.do/privacy-policy
 
 ## Plans
 
