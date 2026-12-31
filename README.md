@@ -75,6 +75,18 @@ with the same Claude account.
 
 [![Install MCP Server](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=flask&config=eyJ1cmwiOiJodHRwczovL2FwaS5mbGFzay5kby9hcGkvbWNwL21jcCJ9)
 
+## Try asking your agent
+
+- **Claude Code**: "Upload ./out/video.mp4 to Flask so I can review it."
+- **Codex**: "Render the intro, upload it to Flask with the project source zip, and share the
+  link."
+- **Cursor**: "Upload this new render to Flask as the next version of the launch video."
+- **Claude apps, or any chat app connected to Flask**: "Import this Google Drive video
+  into Flask so I can leave voice feedback", with the share link.
+
+When you are done reviewing, say so: "Read all the feedback on my latest cut and list the
+exact changes."
+
 ## The loop
 
 ```

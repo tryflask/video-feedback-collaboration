@@ -1,0 +1,43 @@
+{
+  "name": "flask",
+  "version": "0.0.0",
+  "description": "Review and iterate on videos, animations, and images with your team in Flask (flask.do). Not the Python web framework.",
+  "author": {
+    "name": "Flask",
+    "email": "hello@flask.do",
+    "url": "https://flask.do"
+  },
+  "homepage": "https://flask.do/mcp",
+  "repository": "https://github.com/tryflask/video-feedback-collaboration",
+  "license": "MIT",
+  "keywords": [
+    "video-review",
+    "video-feedback",
+    "collaboration",
+    "remotion",
+    "hyperframes",
+    "motion-graphics",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Flask Video Review",
+    "shortDescription": "Video review and feedback",
+    "longDescription": "Review and iterate on videos, animations, and images with your team in Flask (flask.do). Upload a draft from Codex or import a video from a public link, share one link for timestamped voice, screen, drawing, and text feedback, and let ChatGPT or Codex read every note and ship the next version.",
+    "developerName": "Flask",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://flask.do/mcp",
+    "supportURL": "https://flask.do/mcp#support",
+    "privacyPolicyURL": "https://flask.do/privacy-policy",
+    "termsOfServiceURL": "https://flask.do/terms-of-service",
+    "defaultPrompt": [
+      "Import this Google Drive video into Flask so I can leave voice feedback",
+      "Read all feedback on my latest cut and list the exact changes",
+      "Upload the next version of this video to Flask and share the link"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
