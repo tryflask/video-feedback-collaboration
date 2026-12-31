@@ -81,8 +81,8 @@ with the same Claude account.
 - **Codex**: "Render the intro, upload it to Flask with the project source zip, and share the
   link."
 - **Cursor**: "Upload this new render to Flask as the next version of the launch video."
-- **Claude apps, or any chat app connected to Flask**: "Import this Google Drive video
-  into Flask so I can leave voice feedback", with the share link.
+- **Claude apps or ChatGPT** ([ChatGPT setup](https://flask.do/mcp#connect)): "Import this
+  Google Drive video into Flask so I can leave voice feedback", with the share link.
 
 When you are done reviewing, say so: "Read all the feedback on my latest cut and list the
 exact changes."
