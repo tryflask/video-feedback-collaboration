@@ -96,12 +96,12 @@ with the same Claude account.
 - **Codex**: "Render the intro, upload it to Flask with the project source zip, and share the
   link."
 - **Cursor**: "Upload this new render to Flask as the next version of the launch video."
-- **Claude apps**: "Import this video into Flask so my team can leave voice feedback", with
-  a public link to the MP4 file.
-- **ChatGPT** ([setup](https://flask.do/mcp#connect)): "Upload this video to Flask so my
-  team can leave voice feedback", with the video attached to the message.
+- **Claude apps or ChatGPT** ([ChatGPT setup](https://flask.do/mcp#connect)): "Import this
+  Google Drive video into Flask so I can leave voice feedback", with the share link.
+- **ChatGPT**: "Upload this video to Flask so my team can leave voice feedback", with the
+  video attached to the message.
 
-Attaching the video works in ChatGPT only. In the Claude apps, if it has no public link,
+Attaching the video works in ChatGPT only. In the Claude apps, share a link to it, or
 upload it on [flask.do](https://flask.do) and ask Claude to read the feedback.
 
 When you are done reviewing, say so: "Read all the feedback on my latest cut and list the
