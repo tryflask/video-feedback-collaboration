@@ -4,11 +4,26 @@ Video review and collaboration for you, your team and your agents: a skill for
 Claude Code, Codex, Cursor and any agent that edits or makes video. It runs on
 [Flask](https://flask.do), so you need a Flask account (free plan below).
 
+**Add Flask to Claude:** [Claude connector](https://claude.ai/directory/flask-video) for
+claude.ai, Claude Desktop and Cowork.
+
+In Claude Code:
+
+```
+/plugin marketplace add tryflask/video-feedback-collaboration
+/plugin install flask@flask
+```
+
+Then run `/mcp`, choose `flask` and sign in. You can also add the plugin to your Claude
+account from [Claude's marketplace](https://claude.com/marketplace/plugins/flask).
+
+For Codex, Cursor and other agents, see [Install](#install).
+
 Flask is where a video gets reviewed. Your agent uploads what it
 makes (a cut, a render, an animation, a motion graphic, an image) and gives you the
-link at once. You, your team or your client review it by typing, drawing on the
-frame, or recording your voice, camera or screen over it, and every note lands on
-its moment. The agent reads that feedback, including each recording's transcript and
+link at once. You, your team or your client review it by recording your voice, camera
+or screen over it, drawing on the frame, or typing, and every note lands on its
+moment. The agent reads that feedback, including each recording's transcript and
 the frames it points at, makes the changes and uploads the next version of the same
 asset. One link always shows the latest cut, with every earlier version and its
 notes behind it.
