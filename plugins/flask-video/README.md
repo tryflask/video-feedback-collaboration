@@ -19,7 +19,8 @@ The plugin has no hooks, scripts or local programs.
 ## How it works
 
 1. You ask your agent to put a video, animation or image on Flask. It uploads the file
-   and gives you a link.
+   and gives you a link. Flask asks for your feedback on it, unless you tell the agent
+   not to.
 2. You, your team or your client open the link and leave feedback on the frame: typed
    comments, drawings, or a voice, camera or screen recording.
 3. You tell the agent the review is done. It reads the feedback, makes the changes and

@@ -32,6 +32,19 @@ not available, tell the user that Flask needs to be connected with their Flask a
    user wants the result reviewed, upload it as the next version, and mark the handled
    notes Done with `feedback_update`.
 
+## Uploading
+
+The tool depends on where the file is:
+
+- **A file on this computer**, with a shell: `upload_file_start`, the command it returns,
+  then `upload_file_complete`.
+- **A public link to the video file**, such as an MP4: `upload_video`.
+- **A file attached in ChatGPT**: `upload_attached_media`. This works in ChatGPT only.
+
+By default an upload also asks the user for feedback in Flask. With `ask_user` set to
+false it does not, for example when the user only wants the file stored. That setting is
+on `upload_file_complete`, `upload_video` and `upload_attached_media`.
+
 ## With a team
 
 - Sharing changes only when the user asks for it (`items_update`).

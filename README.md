@@ -98,6 +98,11 @@ with the same Claude account.
 - **Cursor**: "Upload this new render to Flask as the next version of the launch video."
 - **Claude apps or ChatGPT** ([ChatGPT setup](https://flask.do/mcp#connect)): "Import this
   Google Drive video into Flask so I can leave voice feedback", with the share link.
+- **ChatGPT**: "Upload this video to Flask so my team can leave voice feedback", with the
+  video attached to the message.
+
+Attaching the video works in ChatGPT only. In the Claude apps, share a link to it, or
+upload it on [flask.do](https://flask.do) and ask Claude to read the feedback.
 
 When you are done reviewing, say so: "Read all the feedback on my latest cut and list the
 exact changes."
@@ -105,10 +110,12 @@ exact changes."
 ## The loop
 
 ```
-agent renders -> uploads to Flask -> you get the link at once
+agent renders -> uploads to Flask -> you get the link, and Flask asks for your feedback
 you leave feedback on the frame -> you say you are done -> the agent reads it all
 agent makes the changes -> uploads v2 with version_of -> the same link shows v2
 ```
+
+Flask asks you about each upload your agent makes, unless you tell the agent not to.
 
 Each version the agent makes by code carries its working files (`source.zip`) and
 notes on what changed, so anyone, person or agent, can pick up the work from the
