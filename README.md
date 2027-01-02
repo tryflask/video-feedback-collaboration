@@ -2,7 +2,7 @@
 
 Video review and collaboration for you, your team and your agents: a skill for
 Claude Code, Codex, Cursor and any agent that edits or makes video. It runs on
-[Flask](https://flask.do), so you need a Flask account.
+[Flask](https://flask.do), so you need a Flask account (free plan below).
 
 **Add Flask to Claude:** [Claude connector](https://claude.ai/directory/flask-video) for
 claude.ai, Claude Desktop and Cowork.
