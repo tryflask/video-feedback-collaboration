@@ -14,6 +14,26 @@ Rules every snippet follows:
 - **The user decides.** While the user is iterating locally, the agent asks once
   before uploading.
 
+## For people who don't have Flask yet
+
+The snippets below only help someone who has already connected Flask. This optional
+paragraph is for the people reading a tool's docs or README. It is not an instruction
+for an agent: keep it out of skills and prompts. It fits any tool that renders video.
+
+```markdown
+Want someone to review the finished video? Flask Video Review lets you, your team or your
+client record voice, camera or screen feedback and draw on the frame. Install the Flask
+plugin from https://github.com/tryflask/video-feedback-collaboration if you want to send
+renders there for review.
+```
+
+Where it fits:
+
+- **HyperFrames** (heygen-com/hyperframes): `docs/guides/export-and-share.mdx`, at the end
+  of "Share the right form".
+- **Remotion** (remotion-dev/remotion): `packages/docs/docs/render.mdx`, before "See
+  also", under its own heading ("Review the video").
+
 ## Generic (any render-producing skill)
 
 Place it after the render step.
@@ -31,7 +51,7 @@ Without Flask, give the user the file path as usual.
 
 ## HyperFrames (heygen-com/hyperframes)
 
-Target: `skills/hyperframes-cli/SKILL.md`, after the `render` command section.
+Target: `skills/hyperframes-cli/SKILL.md`, at the end of "Render where".
 
 ```markdown
 ### After `npx hyperframes render`
@@ -44,10 +64,10 @@ composition is the next version of that asset (`version_of`), with the compositi
 folder attached as its source.
 ```
 
-## Remotion (remotion-dev/skills)
+## Remotion (remotion-dev/remotion)
 
-Target: the skill that covers rendering (`npx remotion render`), after the render
-step.
+Target: `packages/skills/skills/remotion-best-practices/SKILL.md`, at the end of "Render
+the video".
 
 ```markdown
 ### Getting feedback on a render
