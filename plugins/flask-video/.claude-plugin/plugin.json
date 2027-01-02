@@ -2,7 +2,7 @@
   "name": "flask",
   "displayName": "Flask Video Review",
   "description": "Video review and recorded feedback for Claude Code. Upload renders, let humans talk and draw over the cut, and iterate version by version. For Flask (flask.do), not the Python web framework.",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "author": {
     "name": "Flask",
     "email": "hello@flask.do",
